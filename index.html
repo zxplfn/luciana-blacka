@@ -269,7 +269,7 @@ section{position:relative}
 /* PROPERTIES */
 .props{background:var(--bg-soft)}
 .props-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}
-.prop{position:relative;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(4,19,46,.07);transition:transform .4s,box-shadow .4s}
+.prop{display:block;color:inherit;position:relative;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 10px 30px rgba(4,19,46,.07);transition:transform .4s,box-shadow .4s}
 .prop:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(4,19,46,.14)}
 .prop .media{aspect-ratio:4/3;overflow:hidden;position:relative}
 .prop .media img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
@@ -289,8 +289,8 @@ section{position:relative}
 .prop .meta b{color:var(--ink);font-weight:700}
 .prop .price-row{display:flex;align-items:baseline;justify-content:space-between;margin-top:16px}
 .prop .price-row .p{font-family:'Anton',sans-serif;font-size:1.7rem;color:var(--blue)}
-.prop .price-row a{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--red);transition:gap .3s}
-.prop .price-row a:hover{text-decoration:underline}
+.prop .price-row a,.prop .price-row .cta-link{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--red);transition:gap .3s}
+.prop:hover .price-row .cta-link{text-decoration:underline}
 
 /* CONTACT */
 .contact{background:linear-gradient(160deg,#04132e 0%,#021024 100%);color:#fff}
@@ -522,15 +522,15 @@ footer{background:#021024;border-top:4px solid var(--red);padding:50px 0 38px;co
       <p>Aktuální nabídka i reference úspěšně prodaných nemovitostí. Hledáte něco konkrétního? Ozvěte se — mám i tipy mimo inzerci.</p>
     </div>
     <div class="props-grid">
-      <div class="prop reveal">
-        <div class="media"><span class="status">K prodeji</span><img src="assets/house-full.png" alt="Moderní vila" /></div>
+      <a class="prop reveal" href="https://www.remax-czech.cz/reality/detail/441118/prodej-chaty-chalupy-48-m2-tuchorice" target="_blank" rel="noopener">
+        <div class="media"><span class="status">K prodeji</span><img src="assets/chalupa-tuchorice.png" alt="Chata / chalupa Tuchořice" /></div>
         <div class="body">
-          <h3>Moderní vila s kamenným obkladem</h3>
-          <div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Praha-západ · Jesenice</div>
-          <div class="meta"><span><b>5+kk</b> dispozice</span><span><b>240 m²</b> plocha</span><span><b>820 m²</b> pozemek</span></div>
-          <div class="price-row"><span class="p">18 900 000 Kč</span><a href="#contact">Mám zájem →</a></div>
+          <h3>Chata / chalupa s terasou</h3>
+          <div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Tuchořice – Třeskonice · Ústecký kraj</div>
+          <div class="meta"><span><b>3 místnosti</b> dispozice</span><span><b>48 m²</b> plocha</span><span><b>412 m²</b> pozemek</span></div>
+          <div class="price-row"><span class="p">2 200 000 Kč</span><span class="cta-link">Zobrazit detail →</span></div>
         </div>
-      </div>
+      </a>
       <div class="prop reveal">
         <div class="media"><span class="status reserved">Rezervováno</span><img src="assets/house-split.png" alt="Dvojdům" /></div>
         <div class="body">
